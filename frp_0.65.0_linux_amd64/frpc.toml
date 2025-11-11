@@ -1,0 +1,9 @@
+serverAddr = "server"
+serverPort = 7000
+
+[[proxies]]
+name = "socks"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 1080
+remotePort = 6000
